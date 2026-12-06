@@ -185,6 +185,12 @@ jobs:
               if vid:
                   rss[vid] = e.findtext("a:published", namespaces=ns) or ""
 
+          item_ids = {it["id"] for it in items}
+          for vid in rss:
+              if vid not in item_ids:
+                  # RSS-only entries are Shorts (or similar) that the Videos tab omits.
+                  items.append({"id": vid, "rel": "", "member": False, "short": True})
+
           def rel_delta(text: str):
               m2 = REL_RE.search(text or "")
               if not m2:
@@ -217,6 +223,7 @@ jobs:
                   "published_approx": approx,
                   "published_text": it["rel"],
                   "members_only": bool(it["member"]),
+                  "is_short": bool(it.get("short")),
               })
 
           path = pathlib.Path("data/wangzhian.json")
@@ -268,7 +275,8 @@ jobs:
           }
           path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           gated = sum(1 for v in videos if v.get("members_only"))
-          print(f"wrote {len(videos)} videos, checked {checked}, members-only {gated}, channel {cid}")
+          shorts = sum(1 for v in videos if v.get("is_short"))
+          print(f"wrote {len(videos)} videos, checked {checked}, members-only {gated}, shorts {shorts}, channel {cid}")
           PY
 
       - name: Commit
