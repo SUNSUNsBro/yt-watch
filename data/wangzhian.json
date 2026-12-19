@@ -1,28 +1,52 @@
 {
   "channel": "@wangzhian",
   "channel_id": "UCBKDRq35-L8xev4O7ZqBeLg",
-  "checked_at": "2026-12-19T00:04:06Z",
+  "checked_at": "2026-12-19T11:24:59Z",
   "videos": [
+    {
+      "id": "LUqFMhrZwl4",
+      "published": "2026-12-19T04:33:56+00:00",
+      "published_approx": "2026-12-19T05:24:59Z",
+      "published_text": "6 hours ago",
+      "members_only": false,
+      "is_short": false
+    },
+    {
+      "id": "6VoiEfKKLek",
+      "published": "2026-12-19T03:00:34+00:00",
+      "published_approx": "2026-12-19T03:24:59Z",
+      "published_text": "8 hours ago",
+      "members_only": false,
+      "is_short": false
+    },
+    {
+      "id": "DR4VhC4NW4A",
+      "published": "2026-12-19T01:00:13+00:00",
+      "published_approx": "2026-12-19T01:24:59Z",
+      "published_text": "10 hours ago",
+      "members_only": false,
+      "is_short": false
+    },
     {
       "id": "q2CR3naNsWI",
       "published": "2026-12-18T12:00:11+00:00",
-      "published_approx": "2026-12-18T12:04:06Z",
-      "published_text": "12 hours ago",
+      "published_approx": "2026-12-18T12:24:59Z",
+      "published_text": "23 hours ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "jcP53CrumX8",
       "published": "2026-12-18T01:00:20+00:00",
-      "published_approx": "2026-12-18T01:04:06Z",
-      "published_text": "23 hours ago",
+      "published_approx": "2026-12-18T11:24:59Z",
+      "published_text": "1 day ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "SbE4oxRVTWY",
       "published": "",
-      "published_approx": "2026-12-18T00:04:06Z",
+      "published_approx": "2026-12-18T11:24:59Z",
       "published_text": "1 day ago",
       "members_only": true,
       "is_short": false
@@ -30,7 +54,7 @@
     {
       "id": "W4eVTfsYmPA",
       "published": "",
-      "published_approx": "2026-12-18T00:04:06Z",
+      "published_approx": "2026-12-18T11:24:59Z",
       "published_text": "1 day ago",
       "members_only": true,
       "is_short": false
@@ -38,7 +62,7 @@
     {
       "id": "vSSnvJRKNZk",
       "published": "2026-12-17T12:00:22+00:00",
-      "published_approx": "2026-12-18T00:04:06Z",
+      "published_approx": "2026-12-18T11:24:59Z",
       "published_text": "1 day ago",
       "members_only": false,
       "is_short": false
@@ -46,7 +70,7 @@
     {
       "id": "vPdBlyiCnWA",
       "published": "2026-12-16T12:00:20+00:00",
-      "published_approx": "2026-12-17T00:04:06Z",
+      "published_approx": "2026-12-17T11:24:59Z",
       "published_text": "2 days ago",
       "members_only": false,
       "is_short": false
@@ -54,7 +78,7 @@
     {
       "id": "wfb7trxKNrs",
       "published": "2026-12-15T12:00:28+00:00",
-      "published_approx": "2026-12-16T00:04:06Z",
+      "published_approx": "2026-12-16T11:24:59Z",
       "published_text": "3 days ago",
       "members_only": false,
       "is_short": false
@@ -62,31 +86,31 @@
     {
       "id": "l_r6tD-T6Cs",
       "published": "2026-12-15T11:04:26+00:00",
-      "published_approx": "2026-12-16T00:04:06Z",
-      "published_text": "3 days ago",
+      "published_approx": "2026-12-15T11:24:59Z",
+      "published_text": "4 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "TLC3T53b4-w",
-      "published": "2026-12-15T06:03:00+00:00",
-      "published_approx": "2026-12-16T00:04:06Z",
-      "published_text": "3 days ago",
+      "published": "",
+      "published_approx": "2026-12-15T11:24:59Z",
+      "published_text": "4 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "IM4ZTIz7P_g",
-      "published": "2026-12-15T01:59:52+00:00",
-      "published_approx": "2026-12-16T00:04:06Z",
-      "published_text": "3 days ago",
+      "published": "",
+      "published_approx": "2026-12-15T11:24:59Z",
+      "published_text": "4 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "2neHhPKk6eU",
-      "published": "2026-12-14T12:00:19+00:00",
-      "published_approx": "2026-12-15T00:04:06Z",
+      "published": "",
+      "published_approx": "2026-12-15T11:24:59Z",
       "published_text": "4 days ago",
       "members_only": false,
       "is_short": false
@@ -94,31 +118,31 @@
     {
       "id": "2E-THFNrlc4",
       "published": "",
-      "published_approx": "2026-12-15T00:04:06Z",
-      "published_text": "4 days ago",
+      "published_approx": "2026-12-14T11:24:59Z",
+      "published_text": "5 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "Joi6WVrJZ2g",
       "published": "",
-      "published_approx": "2026-12-13T00:04:06Z",
-      "published_text": "6 days ago",
+      "published_approx": "2026-12-12T11:24:59Z",
+      "published_text": "7 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "WKAh1adSAus",
       "published": "",
-      "published_approx": "2026-12-13T00:04:06Z",
-      "published_text": "6 days ago",
+      "published_approx": "2026-12-12T11:24:59Z",
+      "published_text": "7 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "wvFcM7sdPoA",
       "published": "",
-      "published_approx": "2026-12-12T00:04:06Z",
+      "published_approx": "2026-12-12T11:24:59Z",
       "published_text": "7 days ago",
       "members_only": false,
       "is_short": false
@@ -126,23 +150,23 @@
     {
       "id": "QCw1WYoFCPs",
       "published": "",
-      "published_approx": "2026-12-12T00:04:06Z",
-      "published_text": "7 days ago",
+      "published_approx": "2026-12-11T11:24:59Z",
+      "published_text": "8 days ago",
       "members_only": true,
       "is_short": false
     },
     {
       "id": "HZsMi3S4nA0",
       "published": "",
-      "published_approx": "2026-12-12T00:04:06Z",
-      "published_text": "7 days ago",
+      "published_approx": "2026-12-11T11:24:59Z",
+      "published_text": "8 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "bISFiP4P_hQ",
       "published": "",
-      "published_approx": "2026-12-10T00:04:06Z",
+      "published_approx": "2026-12-10T11:24:59Z",
       "published_text": "9 days ago",
       "members_only": false,
       "is_short": false
@@ -150,7 +174,7 @@
     {
       "id": "gV8O_tNSSOA",
       "published": "",
-      "published_approx": "2026-12-09T00:04:06Z",
+      "published_approx": "2026-12-09T11:24:59Z",
       "published_text": "10 days ago",
       "members_only": false,
       "is_short": false
@@ -158,15 +182,15 @@
     {
       "id": "SZt4YCkt83g",
       "published": "",
-      "published_approx": "2026-12-09T00:04:06Z",
-      "published_text": "10 days ago",
+      "published_approx": "2026-12-08T11:24:59Z",
+      "published_text": "11 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "rsiSa1x0k7U",
       "published": "",
-      "published_approx": "2026-12-08T00:04:06Z",
+      "published_approx": "2026-12-08T11:24:59Z",
       "published_text": "11 days ago",
       "members_only": false,
       "is_short": false
@@ -174,39 +198,39 @@
     {
       "id": "nmJXPp3g7DI",
       "published": "",
-      "published_approx": "2026-12-07T00:04:06Z",
-      "published_text": "12 days ago",
+      "published_approx": "2026-12-06T11:24:59Z",
+      "published_text": "13 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "p0gJzXBKv70",
       "published": "",
-      "published_approx": "2026-12-06T00:04:06Z",
-      "published_text": "13 days ago",
+      "published_approx": "2026-12-05T11:24:59Z",
+      "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "hqUi9GCWBrg",
       "published": "",
-      "published_approx": "2026-12-06T00:04:06Z",
-      "published_text": "13 days ago",
+      "published_approx": "2026-12-05T11:24:59Z",
+      "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "2U_D4Apwy4o",
       "published": "",
-      "published_approx": "2026-12-06T00:04:06Z",
-      "published_text": "13 days ago",
+      "published_approx": "2026-12-05T11:24:59Z",
+      "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "FhLlntc7Amo",
       "published": "",
-      "published_approx": "2026-12-05T00:04:06Z",
+      "published_approx": "2026-12-05T11:24:59Z",
       "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
@@ -214,34 +238,18 @@
     {
       "id": "Nn3pegOW9Zk",
       "published": "",
-      "published_approx": "2026-12-05T00:04:06Z",
+      "published_approx": "2026-12-05T11:24:59Z",
       "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
     },
     {
-      "id": "gjU7oOVaLqg",
-      "published": "",
-      "published_approx": "2026-12-05T00:04:06Z",
-      "published_text": "2 weeks ago",
+      "id": "TA3oviHUxmo",
+      "published": "2026-12-19T06:00:30+00:00",
+      "published_approx": "",
+      "published_text": "",
       "members_only": false,
-      "is_short": false
-    },
-    {
-      "id": "P3QITEHALkU",
-      "published": "",
-      "published_approx": "2026-12-05T00:04:06Z",
-      "published_text": "2 weeks ago",
-      "members_only": false,
-      "is_short": false
-    },
-    {
-      "id": "38d1XoQf8yI",
-      "published": "",
-      "published_approx": "2026-12-05T00:04:06Z",
-      "published_text": "2 weeks ago",
-      "members_only": true,
-      "is_short": false
+      "is_short": true
     },
     {
       "id": "j0CPAxPY_ew",
@@ -278,14 +286,6 @@
     {
       "id": "Dfo0p_hd7tQ",
       "published": "2026-12-15T06:56:06+00:00",
-      "published_approx": "",
-      "published_text": "",
-      "members_only": false,
-      "is_short": true
-    },
-    {
-      "id": "iTR1BXKeXik",
-      "published": "2026-12-15T06:20:32+00:00",
       "published_approx": "",
       "published_text": "",
       "members_only": false,
