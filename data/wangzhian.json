@@ -1,52 +1,60 @@
 {
   "channel": "@wangzhian",
   "channel_id": "UCBKDRq35-L8xev4O7ZqBeLg",
-  "checked_at": "2026-12-28T00:31:46Z",
+  "checked_at": "2026-12-28T18:28:01Z",
   "videos": [
+    {
+      "id": "z8NONxZFwe4",
+      "published": "2026-12-28T12:00:33+00:00",
+      "published_approx": "2026-12-28T12:28:01Z",
+      "published_text": "6 hours ago",
+      "members_only": false,
+      "is_short": false
+    },
     {
       "id": "KjCWyVLEDMQ",
       "published": "2026-12-25T12:00:12+00:00",
-      "published_approx": "2026-12-26T00:31:46Z",
-      "published_text": "2 days ago",
+      "published_approx": "2026-12-25T18:28:01Z",
+      "published_text": "3 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "BzYFItEICsg",
       "published": "2026-12-23T12:00:15+00:00",
-      "published_approx": "2026-12-24T00:31:46Z",
-      "published_text": "4 days ago",
+      "published_approx": "2026-12-23T18:28:01Z",
+      "published_text": "5 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "MqooY-_c1Zw",
       "published": "2026-12-23T07:58:59+00:00",
-      "published_approx": "2026-12-24T00:31:46Z",
-      "published_text": "4 days ago",
+      "published_approx": "2026-12-23T18:28:01Z",
+      "published_text": "5 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "ACHR9gRKXiw",
       "published": "2026-12-22T12:00:25+00:00",
-      "published_approx": "2026-12-23T00:31:46Z",
-      "published_text": "5 days ago",
+      "published_approx": "2026-12-22T18:28:01Z",
+      "published_text": "6 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "xGXnDpM8b4E",
       "published": "2026-12-21T12:00:30+00:00",
-      "published_approx": "2026-12-22T00:31:46Z",
-      "published_text": "6 days ago",
+      "published_approx": "2026-12-21T18:28:01Z",
+      "published_text": "7 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "_xI9HaZEKhY",
       "published": "2026-12-21T01:00:43+00:00",
-      "published_approx": "2026-12-28T00:30:50Z",
+      "published_approx": "2026-12-28T18:27:05Z",
       "published_text": "56 seconds",
       "members_only": false,
       "is_short": false
@@ -54,55 +62,55 @@
     {
       "id": "SbE4oxRVTWY",
       "published": "2026-12-20T01:00:39+00:00",
-      "published_approx": "2026-12-21T00:31:46Z",
-      "published_text": "7 days ago",
+      "published_approx": "2026-12-20T18:28:01Z",
+      "published_text": "8 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "LUqFMhrZwl4",
       "published": "2026-12-19T04:33:56+00:00",
-      "published_approx": "2026-12-20T00:31:46Z",
-      "published_text": "8 days ago",
+      "published_approx": "2026-12-19T18:28:01Z",
+      "published_text": "9 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "6VoiEfKKLek",
-      "published": "2026-12-19T03:00:34+00:00",
-      "published_approx": "2026-12-20T00:31:46Z",
-      "published_text": "8 days ago",
+      "published": "",
+      "published_approx": "2026-12-19T18:28:01Z",
+      "published_text": "9 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "DR4VhC4NW4A",
       "published": "",
-      "published_approx": "2026-12-20T00:31:46Z",
-      "published_text": "8 days ago",
+      "published_approx": "2026-12-19T18:28:01Z",
+      "published_text": "9 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "q2CR3naNsWI",
       "published": "",
-      "published_approx": "2026-12-19T00:31:46Z",
-      "published_text": "9 days ago",
+      "published_approx": "2026-12-18T18:28:01Z",
+      "published_text": "10 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "jcP53CrumX8",
       "published": "",
-      "published_approx": "2026-12-19T00:31:46Z",
-      "published_text": "9 days ago",
+      "published_approx": "2026-12-18T18:28:01Z",
+      "published_text": "10 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "W4eVTfsYmPA",
       "published": "",
-      "published_approx": "2026-12-18T00:31:46Z",
+      "published_approx": "2026-12-18T18:28:01Z",
       "published_text": "10 days ago",
       "members_only": true,
       "is_short": false
@@ -110,71 +118,71 @@
     {
       "id": "vSSnvJRKNZk",
       "published": "",
-      "published_approx": "2026-12-18T00:31:46Z",
-      "published_text": "10 days ago",
+      "published_approx": "2026-12-17T18:28:01Z",
+      "published_text": "11 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "vPdBlyiCnWA",
       "published": "",
-      "published_approx": "2026-12-17T00:31:46Z",
-      "published_text": "11 days ago",
+      "published_approx": "2026-12-16T18:28:01Z",
+      "published_text": "12 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "wfb7trxKNrs",
       "published": "",
-      "published_approx": "2026-12-16T00:31:46Z",
-      "published_text": "12 days ago",
+      "published_approx": "2026-12-15T18:28:01Z",
+      "published_text": "13 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "l_r6tD-T6Cs",
       "published": "",
-      "published_approx": "2026-12-16T00:31:46Z",
-      "published_text": "12 days ago",
+      "published_approx": "2026-12-15T18:28:01Z",
+      "published_text": "13 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "TLC3T53b4-w",
       "published": "",
-      "published_approx": "2026-12-16T00:31:46Z",
-      "published_text": "12 days ago",
+      "published_approx": "2026-12-15T18:28:01Z",
+      "published_text": "13 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "IM4ZTIz7P_g",
       "published": "",
-      "published_approx": "2026-12-16T00:31:46Z",
-      "published_text": "12 days ago",
+      "published_approx": "2026-12-15T18:28:01Z",
+      "published_text": "13 days ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "2neHhPKk6eU",
       "published": "",
-      "published_approx": "2026-12-15T00:31:46Z",
-      "published_text": "13 days ago",
+      "published_approx": "2026-12-14T18:28:01Z",
+      "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "2E-THFNrlc4",
       "published": "",
-      "published_approx": "2026-12-15T00:31:46Z",
-      "published_text": "13 days ago",
+      "published_approx": "2026-12-14T18:28:01Z",
+      "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
     },
     {
       "id": "Joi6WVrJZ2g",
       "published": "",
-      "published_approx": "2026-12-14T00:31:46Z",
+      "published_approx": "2026-12-14T18:28:01Z",
       "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
@@ -182,7 +190,7 @@
     {
       "id": "WKAh1adSAus",
       "published": "",
-      "published_approx": "2026-12-14T00:31:46Z",
+      "published_approx": "2026-12-14T18:28:01Z",
       "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
@@ -190,7 +198,7 @@
     {
       "id": "wvFcM7sdPoA",
       "published": "",
-      "published_approx": "2026-12-14T00:31:46Z",
+      "published_approx": "2026-12-14T18:28:01Z",
       "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
@@ -198,7 +206,7 @@
     {
       "id": "QCw1WYoFCPs",
       "published": "",
-      "published_approx": "2026-12-14T00:31:46Z",
+      "published_approx": "2026-12-14T18:28:01Z",
       "published_text": "2 weeks ago",
       "members_only": true,
       "is_short": false
@@ -206,7 +214,7 @@
     {
       "id": "HZsMi3S4nA0",
       "published": "",
-      "published_approx": "2026-12-14T00:31:46Z",
+      "published_approx": "2026-12-14T18:28:01Z",
       "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
@@ -214,7 +222,7 @@
     {
       "id": "bISFiP4P_hQ",
       "published": "",
-      "published_approx": "2026-12-14T00:31:46Z",
+      "published_approx": "2026-12-14T18:28:01Z",
       "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
@@ -222,7 +230,7 @@
     {
       "id": "gV8O_tNSSOA",
       "published": "",
-      "published_approx": "2026-12-14T00:31:46Z",
+      "published_approx": "2026-12-14T18:28:01Z",
       "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
@@ -230,15 +238,7 @@
     {
       "id": "SZt4YCkt83g",
       "published": "",
-      "published_approx": "2026-12-14T00:31:46Z",
-      "published_text": "2 weeks ago",
-      "members_only": false,
-      "is_short": false
-    },
-    {
-      "id": "rsiSa1x0k7U",
-      "published": "",
-      "published_approx": "2026-12-14T00:31:46Z",
+      "published_approx": "2026-12-14T18:28:01Z",
       "published_text": "2 weeks ago",
       "members_only": false,
       "is_short": false
